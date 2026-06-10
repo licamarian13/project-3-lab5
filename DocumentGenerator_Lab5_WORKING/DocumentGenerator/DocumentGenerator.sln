@@ -1,0 +1,33 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DocumentGenerator.Core", "src\DocumentGenerator.Core\DocumentGenerator.Core.csproj", "{80BC037F-99B7-424F-A47E-B1A5BC8B390D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DocumentGenerator.App", "src\DocumentGenerator.App\DocumentGenerator.App.csproj", "{593EE87D-0F5B-4AD5-B2E8-6904DD3738C4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DocumentGenerator.Tests", "tests\DocumentGenerator.Tests\DocumentGenerator.Tests.csproj", "{E2DB2CDA-57A9-4123-922B-E4AE5CA9A164}"
+EndProject
+Global
+    GlobalSection(SolutionConfigurationPlatforms) = preSolution
+        Debug|Any CPU = Debug|Any CPU
+        Release|Any CPU = Release|Any CPU
+    EndGlobalSection
+    GlobalSection(ProjectConfigurationPlatforms) = postSolution
+        {80BC037F-99B7-424F-A47E-B1A5BC8B390D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+        {80BC037F-99B7-424F-A47E-B1A5BC8B390D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+        {80BC037F-99B7-424F-A47E-B1A5BC8B390D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+        {80BC037F-99B7-424F-A47E-B1A5BC8B390D}.Release|Any CPU.Build.0 = Release|Any CPU
+        {593EE87D-0F5B-4AD5-B2E8-6904DD3738C4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+        {593EE87D-0F5B-4AD5-B2E8-6904DD3738C4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+        {593EE87D-0F5B-4AD5-B2E8-6904DD3738C4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+        {593EE87D-0F5B-4AD5-B2E8-6904DD3738C4}.Release|Any CPU.Build.0 = Release|Any CPU
+        {E2DB2CDA-57A9-4123-922B-E4AE5CA9A164}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+        {E2DB2CDA-57A9-4123-922B-E4AE5CA9A164}.Debug|Any CPU.Build.0 = Debug|Any CPU
+        {E2DB2CDA-57A9-4123-922B-E4AE5CA9A164}.Release|Any CPU.ActiveCfg = Release|Any CPU
+        {E2DB2CDA-57A9-4123-922B-E4AE5CA9A164}.Release|Any CPU.Build.0 = Release|Any CPU
+    EndGlobalSection
+    GlobalSection(SolutionProperties) = preSolution
+        HideSolutionNode = FALSE
+    EndGlobalSection
+EndGlobal
